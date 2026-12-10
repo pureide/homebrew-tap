@@ -9,9 +9,10 @@ class Pide < Formula
 
   def install
     libexec.install "pureide.mjs", "package.json"
+    node_opt_bin = respond_to?(:formula_opt_bin) ? formula_opt_bin("node") : (HOMEBREW_PREFIX/"opt/node/bin")
     (buildpath/"pide").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["node"].opt_bin}/node" "#{libexec}/pureide.mjs" "$@"
+      exec "#{node_opt_bin}/node" "#{libexec}/pureide.mjs" "$@"
     EOS
     chmod 0755, buildpath/"pide"
     bin.install "pide"
