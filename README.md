@@ -1,6 +1,6 @@
 # PureIDE Homebrew Tap
 
-Official Homebrew tap for **`pide`** (`v1.1.0`), the zero-dependency native terminal connector and local IDE integration bridge maintained by the **PureIDE Cloud Infrastructure & Developer Ecosystem Team**.
+Official Homebrew tap for **`pide`** / **`pureide`** (`v1.1.0`), the zero-dependency native terminal connector and local IDE integration bridge maintained by the **PureIDE Cloud Infrastructure & Developer Ecosystem Team**.
 
 ## Installation
 
@@ -8,6 +8,14 @@ Official Homebrew tap for **`pide`** (`v1.1.0`), the zero-dependency native term
 
 ```sh
 brew install pureide/tap/pide
+# or:
+brew install pureide/tap/pureide
+```
+
+### Windows Native (PowerShell — No WSL Required)
+
+```powershell
+irm https://pureide.com/pide.ps1 | iex
 ```
 
 ### Universal POSIX One-Liner (macOS / Linux / Windows WSL)
