@@ -2,7 +2,7 @@ class Pide < Formula
   desc "Official PureIDE Cloud Workspace native terminal & local IDE connector"
   homepage "https://pureide.com"
   url "https://github.com/pureide/homebrew-tap/releases/download/v1.1.0/pide-1.1.0.tar.gz"
-  sha256 "709e82be1d4b9367e0681535b827f599791444e0bc9d663a709b16d19a684df6"
+  sha256 "c625fcdb24565664d39f79a3a5114b2091dbd22e828b31d625abda81dbe57051"
   license "Apache-2.0"
 
   depends_on "node"
@@ -20,5 +20,6 @@ class Pide < Formula
 
   test do
     assert_equal version.to_s, shell_output("#{bin}/pide --version").strip
+    assert_equal version.to_s, shell_output("#{bin}/pureide --version").strip
   end
 end
