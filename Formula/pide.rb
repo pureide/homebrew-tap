@@ -1,8 +1,8 @@
 class Pide < Formula
   desc "Official PureIDE Cloud Workspace native terminal & local IDE connector"
   homepage "https://pureide.com"
-  url "https://github.com/pureide/homebrew-tap/releases/download/v1.1.0/pide-1.1.0.tar.gz"
-  sha256 "c625fcdb24565664d39f79a3a5114b2091dbd22e828b31d625abda81dbe57051"
+  url "https://github.com/pureide/homebrew-tap/releases/download/v1.2.6/pide-1.2.6.tar.gz"
+  sha256 "4e936f14beaa853962d8a9bbe343168ab808817dcdcc2ebffa4a8ef78d30f444"
   license "Apache-2.0"
 
   depends_on "node"
