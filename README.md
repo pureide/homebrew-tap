@@ -1,6 +1,6 @@
 # PureIDE Homebrew Tap
 
-Official Homebrew tap for **`pide`** / **`pureide`** (`v1.1.0`), the zero-dependency native terminal connector and local IDE integration bridge maintained by the **PureIDE Cloud Infrastructure & Developer Ecosystem Team**.
+Official Homebrew tap for **`pide`** / **`pureide`** (`v1.2.6`), the zero-dependency native terminal connector and local IDE integration bridge maintained by the **PureIDE Cloud Infrastructure & Developer Ecosystem Team**.
 
 ## Installation
 
